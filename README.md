@@ -10,7 +10,7 @@
 
 La práctica integra los contenidos de seguridad informática, seguridad web, bases de datos, redes LAN e inalámbricas. El trabajo consiste en caracterizar una organización, identificar sus activos, amenazas y riesgos, proponer y justificar controles y documentar el análisis con matrices, diagramas y evidencias. La guía se desarrolla progresivamente durante las semanas 1 a 15; el informe y el video se presentan al finalizar la semana 16.
 
-El trabajo puede realizarse individualmente o en grupos de hasta tres personas. La organización del caso de estudio aún está **pendiente de definición**. No se han comenzado actividades técnicas.
+El trabajo puede realizarse individualmente o en grupos de hasta tres personas. El caso de estudio de la Entrega 01 es el **Gobierno Autónomo Descentralizado Municipal de El Chaco**. El análisis se limita a la información proporcionada y no incluye pruebas sobre sistemas reales.
 
 ## Reglas académicas, éticas y de seguridad
 
@@ -57,5 +57,6 @@ Cada etapa conserva espacios para `documento/`, `presentacion/`, `guion-video/` 
 - Instructivo base guardado en `guia/INSTRUCCIONES_BASE_ESTUDIANTES.md`.
 - Análisis de la guía y estructura incremental preparados.
 - Graphify configurado para Antigravity; grafo inicial, reporte, HTML y wiki generados localmente.
-- Organización del caso de estudio pendiente.
-- Contenido técnico y evidencias pendientes; no se han realizado pruebas sobre sistemas.
+- Caso de estudio de la Entrega 01 definido: GAD Municipal de El Chaco.
+- Entrega 01 redactada como análisis preliminar; arquitectura y controles institucionales pendientes de validación.
+- No se consultó Internet ni se realizaron pruebas sobre sistemas.

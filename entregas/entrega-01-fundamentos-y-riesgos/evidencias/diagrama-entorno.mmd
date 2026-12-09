@@ -1,0 +1,40 @@
+flowchart LR
+    ciudadano[Ciudadanía]
+    personal[Personal municipal<br/>perfil por validar]
+    admin[Administración técnica autorizada<br/>perfil por validar]
+    internet((Internet / acceso externo<br/>relación por validar))
+
+    subgraph servicios[Servicios digitales declarados]
+        portal[Portal institucional<br/>gadmunicipalelchaco.gob.ec]
+        gestion[Gestión documental]
+        correo[Correo institucional]
+        tramites[Trámites en línea]
+        asistencia[Control de asistencia]
+        lotaip[LOTAIP]
+        rendicion[Rendición de Cuentas]
+    end
+
+    subgraph soporte[Dependencias de soporte por confirmar]
+        identidad[Identidades y permisos]
+        infra[Infraestructura / proveedor<br/>desconocido]
+        red[Red y conectividad<br/>desconocidas]
+        respaldo[Respaldos y recuperación<br/>por confirmar]
+    end
+
+    ubicacion[Ubicación indicada para el caso:<br/>26 de Mayo y calle Quito<br/>El Chaco, Napo]
+
+    ciudadano -. "acceso a validar" .-> internet
+    internet -. "publicación / atención; validar" .-> portal
+    internet -. "posible canal; validar" .-> tramites
+    internet -. "canal por confirmar" .-> lotaip
+    internet -. "canal por confirmar" .-> rendicion
+    personal -. "uso y permisos por validar" .-> gestion
+    personal -. "uso y permisos por validar" .-> correo
+    personal -. "uso y permisos por validar" .-> asistencia
+    admin -. "administración por validar" .-> servicios
+
+    servicios -. "dependencias no verificadas" .-> identidad
+    servicios -. "alojamiento desconocido" .-> infra
+    servicios -. "conectividad desconocida" .-> red
+    servicios -. "respaldo por validar" .-> respaldo
+    ubicacion -. "no implica ubicación de servidores" .-> servicios
