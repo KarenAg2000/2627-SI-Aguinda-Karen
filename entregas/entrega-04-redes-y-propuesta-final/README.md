@@ -1,12 +1,9 @@
 # Entrega 04 — Redes y propuesta final
 
-**Cobertura:** acumulado de las secciones 1–5 y secciones 6–9 (cierre).
+**Alcance:** acumulado de las secciones 1 a 5, más las secciones 6, 7, 8 y 9 de la guía.
 
-Incluye diseño o simulación de redes LAN e inalámbricas, análisis de tráfico y evidencias en entornos autorizados, integración de la propuesta de seguridad y preparación del informe final UEA y video/exposición de 10–15 minutos.
+Este último avance incorporará el diseño o simulación de redes LAN e inalámbricas, el análisis de tráfico y monitoreo en escenarios propios o autorizados, la propuesta integral de seguridad y la consolidación del informe, evidencias y exposición final de 10 a 15 minutos. No se hará captura de tráfico ni evaluación de redes reales del GAD Municipal de Tena sin autorización expresa.
 
-## Materiales
+**Estructura:** `documento/` para el informe final UEA; `presentacion/` para diapositivas; `guion-video/` para el guion; y `evidencias/` para diagramas, simulaciones y anexos permitidos.
 
-- `documento/`: informe de avance en formato UEA.
-- `presentacion/`: diapositivas de apoyo para exponer.
-- `guion-video/`: guion cronometrado para grabar el video.
-- `evidencias/`: diagramas, matrices, scripts y capturas pertinentes.
+**Estado:** pendiente. No se han realizado análisis ni pruebas técnicas.

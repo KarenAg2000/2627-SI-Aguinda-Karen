@@ -1,12 +1,9 @@
 # Entrega 03 — Seguridad en bases de datos
 
-**Cobertura:** acumulado de las secciones 1–4 y sección 5 (seguridad en bases de datos).
+**Alcance:** acumulado de las secciones 1 a 4, más la sección 5 de la guía.
 
-Se definirá una base de datos para el caso, sus activos y riesgos, un esquema de roles con privilegio mínimo y controles de protección, respaldo y auditoría. La inyección SQL se abordará de forma preventiva y conceptual.
+Este avance describirá una base de datos de referencia para el escenario académico, los activos y riesgos asociados, un esquema de roles y mínimo privilegio, y controles preventivos para acceso, respaldo, auditoría y protección de datos. Cualquier implementación se hará en una instancia propia o de laboratorio, nunca sobre sistemas reales sin autorización.
 
-## Materiales
+**Estructura:** `documento/` para el informe UEA; `presentacion/` para diapositivas; `guion-video/` para el guion; y `evidencias/` para materiales del laboratorio autorizado.
 
-- `documento/`: informe de avance en formato UEA.
-- `presentacion/`: diapositivas de apoyo para exponer.
-- `guion-video/`: guion cronometrado para grabar el video.
-- `evidencias/`: diagramas, matrices, scripts y capturas pertinentes.
+**Estado:** pendiente. No se han realizado análisis ni pruebas técnicas.

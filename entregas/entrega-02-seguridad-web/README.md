@@ -1,12 +1,9 @@
 # Entrega 02 — Seguridad web
 
-**Cobertura:** acumulado de las secciones 1–3 y sección 4 (seguridad web).
+**Alcance:** acumulado de las secciones 1, 2 y 3, más la sección 4 de la guía.
 
-Se definirá una aplicación relacionada con el caso, su arquitectura y superficie de ataque; se revisarán riesgos con referencia a OWASP y se propondrán controles de desarrollo seguro. Cualquier revisión práctica se limitará a laboratorios propios, simulados o expresamente autorizados.
+Este avance documentará un escenario y arquitectura web de referencia relacionados con el caso, su superficie de riesgo y controles de desarrollo seguro, con OWASP como orientación. Toda revisión práctica se limitará a un laboratorio propio, simulado o expresamente autorizado; no se probarán sistemas reales del GAD Municipal de Tena.
 
-## Materiales
+**Estructura:** `documento/` para el informe UEA; `presentacion/` para diapositivas; `guion-video/` para el guion; y `evidencias/` para materiales creados en entornos controlados.
 
-- `documento/`: informe de avance en formato UEA.
-- `presentacion/`: diapositivas de apoyo para exponer.
-- `guion-video/`: guion cronometrado para grabar el video.
-- `evidencias/`: diagramas, matrices, scripts y capturas pertinentes.
+**Estado:** pendiente. No se han realizado análisis ni pruebas técnicas.

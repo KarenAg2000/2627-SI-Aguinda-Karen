@@ -1,21 +1,32 @@
 # Guía de Prácticas #01
 
-> God node · 9 connections · `guia/Guia_Practicas_01_Seguridad_Informatica.pdf`
+> 6 nodes · cohesion 0.53
 
-**Community:** [Community 0](Community_0.md)
+## Key Concepts
 
-## Connections by Relation
+- **Guía de Prácticas #01** (10 connections) — `guia/Guia_Practicas_01_Seguridad_Informatica.pdf`
+- **Entrega 04: redes y propuesta final** (5 connections) — `entregas/entrega-04-redes-y-propuesta-final/README.md`
+- **Presentación final del proyecto** (2 connections) — `guia/Guia_Practicas_01_Seguridad_Informatica.pdf`
+- **Propuesta integral de seguridad** (2 connections) — `guia/Guia_Practicas_01_Seguridad_Informatica.pdf`
+- **Seguridad LAN e inalámbrica** (2 connections) — `guia/Guia_Practicas_01_Seguridad_Informatica.pdf`
+- **Tráfico, monitoreo y evidencias** (2 connections) — `guia/Guia_Practicas_01_Seguridad_Informatica.pdf`
 
-### incluye
-- [Gestión de riesgos](Gestión_de_riesgos.md) `INFERRED`
-- [Propuesta integral de seguridad](Propuesta_integral_de_seguridad.md) `INFERRED`
-- [Seguridad LAN e inalámbrica](Seguridad_LAN_e_inalámbrica.md) `INFERRED`
-- [Seguridad para sistemas web](Seguridad_para_sistemas_web.md) `INFERRED`
-- [Tráfico, monitoreo y evidencias](Tráfico,_monitoreo_y_evidencias.md) `INFERRED`
-- [Entorno organizacional y activos](Entorno_organizacional_y_activos.md) `INFERRED`
-- [Seguridad en bases de datos](Seguridad_en_bases_de_datos.md) `INFERRED`
-- [Fundamentos, modelos y estándares](Fundamentos,_modelos_y_estándares.md) `INFERRED`
-- Informe y presentación final `INFERRED`
+## Relationships
+
+- [Entrega 01: fundamentos y riesgos](Entrega_01-_fundamentos_y_riesgos.md) (3 shared connections)
+- [Metodología de cuatro entregas incrementales](Metodología_de_cuatro_entregas_incrementales.md) (3 shared connections)
+- [Seguridad Informática (UEA-L-UFPTI-015)](Seguridad_Informática_UEA-L-UFPTI-015.md) (1 shared connections)
+
+## Source Files
+
+- `entregas/entrega-04-redes-y-propuesta-final/README.md`
+- `guia/Guia_Practicas_01_Seguridad_Informatica.pdf`
+
+## Audit Trail
+
+- EXTRACTED: 15 (100%)
+- INFERRED: 0 (0%)
+- AMBIGUOUS: 0 (0%)
 
 ---
 

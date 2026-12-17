@@ -1,9 +1,19 @@
-# Graphify temporary data
+# Graphify temporary data and local cache
 graphify-out/cache/
 graphify-out/.graphify_build.json
 graphify-out/.graphify_root
 graphify-out/.graphify_analysis.json
 graphify-out/.graphify_partition_cache.json
+graphify-out/.graphify_labels.json
+graphify-out/.graphify_labels.json.sig
+graphify-out/.graphify_detect.json
+graphify-out/.graphify_ast.json
+graphify-out/.graphify_semantic*.json
+graphify-out/.graphify_chunk_*.json
+graphify-out/.graphify_cached.json
+graphify-out/.graphify_uncached.txt
+graphify-out/.graphify_partial.txt
+graphify-out/.graphify_python
 graphify-out/manifest.json
 
 # Operating-system files
@@ -14,3 +24,5 @@ Desktop.ini
 # Temporary files
 *.tmp
 *.temp
+*.swp
+*~
